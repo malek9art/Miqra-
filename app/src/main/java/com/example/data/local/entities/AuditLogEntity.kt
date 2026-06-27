@@ -1,0 +1,14 @@
+package com.example.data.local.entities
+
+import androidx.room.Entity
+import androidx.room.PrimaryKey
+
+@Entity(tableName = "audit_logs")
+data class AuditLogEntity(
+    @PrimaryKey(autoGenerate = true) val id: Long = 0,
+    val raffleId: Long?,
+    val action: String, // e.g. "تم إنشاء السحب", "بدء عملية السحب", "تم إضافة مشاركين"
+    val details: String,
+    val timestamp: Long = System.currentTimeMillis(),
+    val integrityHash: String // Cryptographic verification for integrity
+)

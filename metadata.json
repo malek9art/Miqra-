@@ -1,0 +1,6 @@
+{
+  "name": "مِقْرَاع",
+  "description": "تطبيق منظم السحوبات والقرعات العلنية بطريقة شفافة وموثوقة ومحمية محلياً بالكامل.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

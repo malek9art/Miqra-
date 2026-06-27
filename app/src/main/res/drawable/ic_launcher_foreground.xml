@@ -1,0 +1,283 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Confetti Group - Floating Joyful Elements -->
+    <!-- Cyan Confetti (Left) -->
+    <path
+        android:pathData="M 18,38 C 19,41 17,44 14,42 C 15,39 17,37 18,38 Z"
+        android:fillColor="#06B6D4" />
+    <!-- Pink Confetti (Right) -->
+    <path
+        android:pathData="M 94,30 C 92,32 89,35 92,37 C 94,35 96,32 94,30 Z"
+        android:fillColor="#EC4899" />
+    <!-- Green Confetti (Right Middle) -->
+    <path
+        android:pathData="M 88,54 C 91,54 93,51 94,50 C 92,50 90,52 88,54 Z"
+        android:fillColor="#10B981" />
+    <!-- Orange Confetti (Left Middle) -->
+    <path
+        android:pathData="M 12,58 L 19,60 L 18,63 L 11,61 Z"
+        android:fillColor="#F97316" />
+    <!-- Blue Confetti (Right Bottom) -->
+    <path
+        android:pathData="M 91,66 C 92,68 94,67 95,64 C 94,64 92,65 91,66 Z"
+        android:fillColor="#3B82F6" />
+    <!-- Green Confetti (Left Bottom) -->
+    <path
+        android:pathData="M 21,72 L 24,71 L 23,74 L 20,75 Z"
+        android:fillColor="#22C55E" />
+
+    <!-- Ribbon Tail (Bottom Left) -->
+    <path
+        android:pathData="M 38,82 C 34,84 28,79 24,82 C 22,83 20,83 18,81 C 23,79 29,83 32,80 L 38,82 Z"
+        android:fillColor="#DC2626" />
+    <!-- Ribbon Tail (Bottom Right) -->
+    <path
+        android:pathData="M 70,82 C 74,84 80,79 84,82 C 86,83 88,83 90,81 C 85,79 79,83 76,80 L 70,82 Z"
+        android:fillColor="#DC2626" />
+
+    <!-- Box Base Shadow -->
+    <path
+        android:pathData="M 28,80 L 54,88 L 80,80 L 54,76 Z"
+        android:fillColor="#20000000" />
+
+    <!-- Box Body Front-Left Face -->
+    <path
+        android:pathData="M 28,54 L 54,64 L 54,84 L 28,74 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="28"
+                android:startY="54"
+                android:endX="54"
+                android:endY="84"
+                android:type="linear">
+                <item android:color="#FBBF24" android:offset="0.0" /> <!-- Bright Yellow-Gold -->
+                <item android:color="#D97706" android:offset="1.0" /> <!-- Warm Amber -->
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Box Body Front-Right Face -->
+    <path
+        android:pathData="M 54,64 L 80,54 L 80,74 L 54,84 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="54"
+                android:startY="64"
+                android:endX="80"
+                android:endY="84"
+                android:type="linear">
+                <item android:color="#F59E0B" android:offset="0.0" />
+                <item android:color="#B45309" android:offset="1.0" /> <!-- Darker Gold/Bronze -->
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Inside Box Opening (Dark Interior to show open depth) -->
+    <path
+        android:pathData="M 28,54 L 54,64 L 80,54 L 54,46 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="54"
+                android:startY="46"
+                android:endX="54"
+                android:endY="64"
+                android:type="linear">
+                <item android:color="#78350F" android:offset="0.0" /> <!-- Deep shadow -->
+                <item android:color="#B45309" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Red Ribbon wrapping Box Body (Left Side) -->
+    <path
+        android:pathData="M 39,58.3 L 45,60.6 L 45,80.6 L 39,78.3 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="39"
+                android:startY="58.3"
+                android:endX="45"
+                android:endY="80.6"
+                android:type="linear">
+                <item android:color="#EF4444" android:offset="0.0" /> <!-- Red -->
+                <item android:color="#991B1B" android:offset="1.0" /> <!-- Dark Red -->
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Red Ribbon wrapping Box Body (Right Side) -->
+    <path
+        android:pathData="M 63,60.6 L 69,58.3 L 69,78.3 L 63,80.6 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="63"
+                android:startY="58.3"
+                android:endX="69"
+                android:endY="80.6"
+                android:type="linear">
+                <item android:color="#DC2626" android:offset="0.0" />
+                <item android:color="#7F1D1D" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Tilted & Lifted Open Lid of the Box -->
+    <!-- Lid Outer Top Face -->
+    <path
+        android:pathData="M 20,44 L 52,32 L 82,42 L 48,56 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="20"
+                android:startY="32"
+                android:endX="82"
+                android:endY="56"
+                android:type="linear">
+                <item android:color="#FCD34D" android:offset="0.0" /> <!-- Golden Light -->
+                <item android:color="#F59E0B" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Lid Front-Left Side Lip -->
+    <path
+        android:pathData="M 20,44 L 48,56 L 48,60 L 20,48 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="20"
+                android:startY="44"
+                android:endX="48"
+                android:endY="60"
+                android:type="linear">
+                <item android:color="#FBBF24" android:offset="0.0" />
+                <item android:color="#D97706" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Lid Front-Right Side Lip -->
+    <path
+        android:pathData="M 48,56 L 82,42 L 82,46 L 48,60 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="48"
+                android:startY="56"
+                android:endX="82"
+                android:endY="60"
+                android:type="linear">
+                <item android:color="#F59E0B" android:offset="0.0" />
+                <item android:color="#B45309" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Red Ribbon wrapping the Lid (Left) -->
+    <path
+        android:pathData="M 33.5,39 L 41.5,36 L 40,52.5 L 31.5,49 L 33.5,39 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="33"
+                android:startY="36"
+                android:endX="40"
+                android:endY="52"
+                android:type="linear">
+                <item android:color="#EF4444" android:offset="0.0" />
+                <item android:color="#B91C1C" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Red Ribbon wrapping the Lid (Right) -->
+    <path
+        android:pathData="M 62,40 L 70,37 L 62.5,50 L 55,47 L 62,40 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="62"
+                android:startY="37"
+                android:endX="62.5"
+                android:endY="50"
+                android:type="linear">
+                <item android:color="#DC2626" android:offset="0.0" />
+                <item android:color="#991B1B" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- 3D Ribbon Bow Loop Left (Large & Elegant) -->
+    <path
+        android:pathData="M 52,32 C 42,16 15,22 24,35 C 30,44 48,34 52,32 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="24"
+                android:startY="18"
+                android:endX="52"
+                android:endY="35"
+                android:type="linear">
+                <item android:color="#F87171" android:offset="0.0" /> <!-- Light soft red highlight -->
+                <item android:color="#EF4444" android:offset="0.4" />
+                <item android:color="#B91C1C" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <!-- Inner Loop Left Shadow for 3D depth -->
+    <path
+        android:pathData="M 46,30 C 38,20 23,24 28,32 C 32,38 42,32 46,30 Z"
+        android:fillColor="#7F1D1D" />
+
+    <!-- 3D Ribbon Bow Loop Right (Large & Elegant) -->
+    <path
+        android:pathData="M 52,32 C 62,16 89,22 80,35 C 74,44 56,34 52,32 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="80"
+                android:startY="18"
+                android:endX="52"
+                android:endY="35"
+                android:type="linear">
+                <item android:color="#F87171" android:offset="0.0" />
+                <item android:color="#EF4444" android:offset="0.4" />
+                <item android:color="#B91C1C" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <!-- Inner Loop Right Shadow for 3D depth -->
+    <path
+        android:pathData="M 58,30 C 66,20 81,24 76,32 C 72,38 62,32 58,30 Z"
+        android:fillColor="#7F1D1D" />
+
+    <!-- Beautiful Gold Medallion / Seal in the center of the ribbon bow -->
+    <!-- Medallion Outer Ribbon Ribbon effect (Backing) -->
+    <path
+        android:pathData="M 45,25 L 49,20 L 53,25 L 57,20 L 61,25 L 57,29 L 53,27 L 49,29 Z"
+        android:fillColor="#B45309" />
+    <path
+        android:pathData="M 45,39 L 49,44 L 53,39 L 57,44 L 61,39 L 57,35 L 53,37 L 49,35 Z"
+        android:fillColor="#B45309" />
+
+    <!-- Main Gold Medallion Circle -->
+    <path
+        android:pathData="M 52,39 C 55.86,39 59,35.86 59,32 C 59,28.14 55.86,25 52,25 C 48.14,25 45,28.14 45,32 C 45,35.86 48.14,39 52,39 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="45"
+                android:startY="25"
+                android:endX="59"
+                android:endY="39"
+                android:type="linear">
+                <item android:color="#FDE047" android:offset="0.0" /> <!-- Bright gold highlight -->
+                <item android:color="#EAB308" android:offset="0.5" />
+                <item android:color="#CA8A04" android:offset="1.0" /> <!-- Deep metallic gold -->
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Inner gold star/accent inside medallion -->
+    <path
+        android:pathData="M 52,28 L 53.5,30.5 L 56,31 L 54,33 L 54.5,36 L 52,34.5 L 49.5,36 L 50,33 L 48,31 L 50.5,30.5 Z"
+        android:fillColor="#FEF08A" />
+
+</vector>
